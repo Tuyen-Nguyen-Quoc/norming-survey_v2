@@ -1,0 +1,616 @@
+{
+ "targets": [
+  {
+   "item_id": "W001",
+   "zh": "护照",
+   "vi": "hộ chiếu",
+   "en": "passport"
+  },
+  {
+   "item_id": "W002",
+   "zh": "历史",
+   "vi": "lịch sử",
+   "en": "history"
+  },
+  {
+   "item_id": "W003",
+   "zh": "问题",
+   "vi": "vấn đề",
+   "en": "question"
+  },
+  {
+   "item_id": "W004",
+   "zh": "市场",
+   "vi": "thị trường",
+   "en": "market"
+  },
+  {
+   "item_id": "W005",
+   "zh": "杂志",
+   "vi": "tạp chí",
+   "en": "magazine"
+  },
+  {
+   "item_id": "W006",
+   "zh": "产品",
+   "vi": "sản phẩm",
+   "en": "product"
+  },
+  {
+   "item_id": "W007",
+   "zh": "文化",
+   "vi": "văn hóa",
+   "en": "culture"
+  },
+  {
+   "item_id": "W008",
+   "zh": "中心",
+   "vi": "trung tâm",
+   "en": "center"
+  },
+  {
+   "item_id": "W009",
+   "zh": "黄瓜",
+   "vi": "dưa leo",
+   "en": "cucumber"
+  },
+  {
+   "item_id": "W010",
+   "zh": "篮球",
+   "vi": "bóng rổ",
+   "en": "basketball"
+  },
+  {
+   "item_id": "W011",
+   "zh": "超市",
+   "vi": "siêu thị",
+   "en": "supermarket"
+  },
+  {
+   "item_id": "W012",
+   "zh": "警察",
+   "vi": "cảnh sát",
+   "en": "police officer"
+  },
+  {
+   "item_id": "W013",
+   "zh": "方法",
+   "vi": "phương pháp",
+   "en": "method"
+  },
+  {
+   "item_id": "W014",
+   "zh": "学生",
+   "vi": "học sinh",
+   "en": "student"
+  },
+  {
+   "item_id": "W015",
+   "zh": "汽车",
+   "vi": "xe hơi",
+   "en": "car"
+  },
+  {
+   "item_id": "W016",
+   "zh": "味道",
+   "vi": "mùi vị",
+   "en": "taste"
+  },
+  {
+   "item_id": "W017",
+   "zh": "顾客",
+   "vi": "khách hàng",
+   "en": "customer"
+  },
+  {
+   "item_id": "W018",
+   "zh": "游戏",
+   "vi": "trò chơi",
+   "en": "game"
+  },
+  {
+   "item_id": "W019",
+   "zh": "教育",
+   "vi": "giáo dục",
+   "en": "education"
+  },
+  {
+   "item_id": "W020",
+   "zh": "答案",
+   "vi": "đáp án",
+   "en": "answer"
+  },
+  {
+   "item_id": "W021",
+   "zh": "天空",
+   "vi": "bầu trời",
+   "en": "sky"
+  },
+  {
+   "item_id": "W022",
+   "zh": "大学",
+   "vi": "đại học",
+   "en": "university"
+  },
+  {
+   "item_id": "W023",
+   "zh": "地图",
+   "vi": "bản đồ",
+   "en": "map"
+  },
+  {
+   "item_id": "W024",
+   "zh": "公园",
+   "vi": "công viên",
+   "en": "park"
+  },
+  {
+   "item_id": "W025",
+   "zh": "活动",
+   "vi": "hoạt động",
+   "en": "activity"
+  },
+  {
+   "item_id": "W026",
+   "zh": "机会",
+   "vi": "cơ hội",
+   "en": "opportunity"
+  },
+  {
+   "item_id": "W027",
+   "zh": "身体",
+   "vi": "thân thể",
+   "en": "body"
+  },
+  {
+   "item_id": "W028",
+   "zh": "土豆",
+   "vi": "khoai tây",
+   "en": "potato"
+  },
+  {
+   "item_id": "W029",
+   "zh": "空调",
+   "vi": "máy lạnh",
+   "en": "air conditioner"
+  },
+  {
+   "item_id": "W030",
+   "zh": "面包",
+   "vi": "bánh mì",
+   "en": "bread"
+  },
+  {
+   "item_id": "W031",
+   "zh": "经济",
+   "vi": "kinh tế",
+   "en": "economy"
+  },
+  {
+   "item_id": "W032",
+   "zh": "太阳",
+   "vi": "thái dương",
+   "en": "sun"
+  },
+  {
+   "item_id": "W033",
+   "zh": "明天",
+   "vi": "ngày mai",
+   "en": "tomorrow"
+  },
+  {
+   "item_id": "W034",
+   "zh": "技术",
+   "vi": "kỹ thuật",
+   "en": "technology"
+  },
+  {
+   "item_id": "W035",
+   "zh": "效果",
+   "vi": "hiệu quả",
+   "en": "effect"
+  },
+  {
+   "item_id": "W036",
+   "zh": "经验",
+   "vi": "kinh nghiệm",
+   "en": "experience"
+  },
+  {
+   "item_id": "W037",
+   "zh": "歌手",
+   "vi": "ca sĩ",
+   "en": "singer"
+  },
+  {
+   "item_id": "W038",
+   "zh": "和平",
+   "vi": "hòa bình",
+   "en": "peace"
+  },
+  {
+   "item_id": "W039",
+   "zh": "电话",
+   "vi": "điện thoại",
+   "en": "telephone"
+  },
+  {
+   "item_id": "W040",
+   "zh": "法律",
+   "vi": "pháp luật",
+   "en": "law"
+  },
+  {
+   "item_id": "W041",
+   "zh": "今天",
+   "vi": "hôm nay",
+   "en": "today"
+  },
+  {
+   "item_id": "W042",
+   "zh": "行李",
+   "vi": "hành lý",
+   "en": "luggage"
+  },
+  {
+   "item_id": "W043",
+   "zh": "时间",
+   "vi": "thời gian",
+   "en": "time"
+  },
+  {
+   "item_id": "W044",
+   "zh": "能力",
+   "vi": "năng lực",
+   "en": "ability"
+  },
+  {
+   "item_id": "W045",
+   "zh": "水平",
+   "vi": "trình độ",
+   "en": "level"
+  },
+  {
+   "item_id": "W046",
+   "zh": "钥匙",
+   "vi": "chìa khóa",
+   "en": "key"
+  },
+  {
+   "item_id": "W047",
+   "zh": "窗户",
+   "vi": "cửa sổ",
+   "en": "window"
+  },
+  {
+   "item_id": "W048",
+   "zh": "科学",
+   "vi": "khoa học",
+   "en": "science"
+  },
+  {
+   "item_id": "W049",
+   "zh": "好处",
+   "vi": "lợi ích",
+   "en": "benefit"
+  },
+  {
+   "item_id": "W050",
+   "zh": "衬衫",
+   "vi": "sơ mi",
+   "en": "shirt"
+  },
+  {
+   "item_id": "W051",
+   "zh": "天气",
+   "vi": "thời tiết",
+   "en": "weather"
+  },
+  {
+   "item_id": "W052",
+   "zh": "昨天",
+   "vi": "hôm qua",
+   "en": "yesterday"
+  },
+  {
+   "item_id": "W053",
+   "zh": "胳膊",
+   "vi": "cánh tay",
+   "en": "arm"
+  },
+  {
+   "item_id": "W054",
+   "zh": "内容",
+   "vi": "nội dung",
+   "en": "content"
+  },
+  {
+   "item_id": "W055",
+   "zh": "西瓜",
+   "vi": "dưa hấu",
+   "en": "watermelon"
+  },
+  {
+   "item_id": "W056",
+   "zh": "月亮",
+   "vi": "mặt trăng",
+   "en": "moon"
+  },
+  {
+   "item_id": "W057",
+   "zh": "影响",
+   "vi": "ảnh hưởng",
+   "en": "influence"
+  },
+  {
+   "item_id": "W058",
+   "zh": "态度",
+   "vi": "thái độ",
+   "en": "attitude"
+  },
+  {
+   "item_id": "W059",
+   "zh": "小说",
+   "vi": "tiểu thuyết",
+   "en": "novel"
+  },
+  {
+   "item_id": "W060",
+   "zh": "眼镜",
+   "vi": "mắt kính",
+   "en": "glasses"
+  },
+  {
+   "item_id": "W061",
+   "zh": "海洋",
+   "vi": "hải dương",
+   "en": "ocean"
+  },
+  {
+   "item_id": "W062",
+   "zh": "人物",
+   "vi": "nhân vật",
+   "en": "character"
+  },
+  {
+   "item_id": "W063",
+   "zh": "楼梯",
+   "vi": "cầu thang",
+   "en": "stairs"
+  },
+  {
+   "item_id": "W064",
+   "zh": "意义",
+   "vi": "ý nghĩa",
+   "en": "meaning"
+  },
+  {
+   "item_id": "W065",
+   "zh": "地球",
+   "vi": "địa cầu",
+   "en": "earth"
+  },
+  {
+   "item_id": "W066",
+   "zh": "空间",
+   "vi": "không gian",
+   "en": "space"
+  },
+  {
+   "item_id": "W067",
+   "zh": "水果",
+   "vi": "trái cây",
+   "en": "fruit"
+  },
+  {
+   "item_id": "W068",
+   "zh": "电脑",
+   "vi": "máy tính",
+   "en": "computer"
+  },
+  {
+   "item_id": "W069",
+   "zh": "厨房",
+   "vi": "nhà bếp",
+   "en": "kitchen"
+  },
+  {
+   "item_id": "W070",
+   "zh": "艺术",
+   "vi": "nghệ thuật",
+   "en": "art"
+  },
+  {
+   "item_id": "W071",
+   "zh": "材料",
+   "vi": "tài liệu",
+   "en": "material"
+  },
+  {
+   "item_id": "W072",
+   "zh": "婚礼",
+   "vi": "hôn lễ",
+   "en": "wedding"
+  },
+  {
+   "item_id": "W073",
+   "zh": "银行",
+   "vi": "ngân hàng",
+   "en": "bank"
+  },
+  {
+   "item_id": "W074",
+   "zh": "交通",
+   "vi": "giao thông",
+   "en": "transport"
+  },
+  {
+   "item_id": "W075",
+   "zh": "律师",
+   "vi": "luật sư",
+   "en": "lawyer"
+  },
+  {
+   "item_id": "W076",
+   "zh": "电影",
+   "vi": "điện ảnh",
+   "en": "movie"
+  },
+  {
+   "item_id": "W077",
+   "zh": "公司",
+   "vi": "công ty",
+   "en": "company"
+  },
+  {
+   "item_id": "W078",
+   "zh": "理由",
+   "vi": "lý do",
+   "en": "reason"
+  },
+  {
+   "item_id": "W079",
+   "zh": "社会",
+   "vi": "xã hội",
+   "en": "society"
+  },
+  {
+   "item_id": "W080",
+   "zh": "牙刷",
+   "vi": "bàn chải",
+   "en": "toothbrush"
+  },
+  {
+   "item_id": "W081",
+   "zh": "外套",
+   "vi": "áo khoác",
+   "en": "jacket"
+  },
+  {
+   "item_id": "W082",
+   "zh": "故事",
+   "vi": "câu chuyện",
+   "en": "story"
+  },
+  {
+   "item_id": "W083",
+   "zh": "邻居",
+   "vi": "hàng xóm",
+   "en": "neighbour"
+  },
+  {
+   "item_id": "W084",
+   "zh": "冰箱",
+   "vi": "tủ lạnh",
+   "en": "refrigerator"
+  },
+  {
+   "item_id": "W085",
+   "zh": "话题",
+   "vi": "chủ đề",
+   "en": "topic"
+  },
+  {
+   "item_id": "W086",
+   "zh": "环境",
+   "vi": "hoàn cảnh",
+   "en": "circumstance"
+  },
+  {
+   "item_id": "W087",
+   "zh": "植物",
+   "vi": "thực vật",
+   "en": "plant"
+  }
+ ],
+ "practice": {
+  "familiarity": {
+   "zh": [
+    {
+     "item_id": "P01",
+     "text": "学校"
+    },
+    {
+     "item_id": "P02",
+     "text": "蜻蜓"
+    }
+   ],
+   "vi": [
+    {
+     "item_id": "P03",
+     "text": "gia đình"
+    },
+    {
+     "item_id": "P04",
+     "text": "bồ hóng"
+    }
+   ],
+   "en": [
+    {
+     "item_id": "P05",
+     "text": "garden"
+    },
+    {
+     "item_id": "P06",
+     "text": "sycophant"
+    }
+   ]
+  },
+  "concreteness": {
+   "zh": [
+    {
+     "item_id": "P07",
+     "text": "椅子"
+    },
+    {
+     "item_id": "P08",
+     "text": "自由"
+    }
+   ],
+   "vi": [
+    {
+     "item_id": "P09",
+     "text": "con mèo"
+    },
+    {
+     "item_id": "P10",
+     "text": "niềm tin"
+    }
+   ],
+   "en": [
+    {
+     "item_id": "P11",
+     "text": "spoon"
+    },
+    {
+     "item_id": "P12",
+     "text": "honesty"
+    }
+   ]
+  },
+  "similarity": [
+   {
+    "item_id": "P13",
+    "zh": "安全",
+    "vi": "an toàn"
+   },
+   {
+    "item_id": "P14",
+    "zh": "衣服",
+    "vi": "quần áo"
+   }
+  ],
+  "meaning_en": [
+   {
+    "item_id": "P15",
+    "zh": "医生",
+    "en": "doctor"
+   },
+   {
+    "item_id": "P16",
+    "zh": "先生",
+    "en": "husband"
+   }
+  ]
+ }
+}
